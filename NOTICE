@@ -1,0 +1,33 @@
+SwiftMic
+Copyright (c) 2026 PrathamSoni09
+
+This project incorporates and builds upon third-party open-source components,
+model architectures, and binary frameworks documented in THIRD_PARTY_NOTICES.md.
+
+Key upstream attributions:
+
+1. VoxLock (Streaming Target Speaker Extraction weights and architecture)
+   Source: https://huggingface.co/arbazsiddiqui/voxlock
+   Copyright 2026 Arbaz Siddiqui — Licensed under Apache License 2.0.
+   Upstream NOTICE credits:
+   - REAL-TSE/wesep-real-tse (tfmap_context_causal_100, Ke Zhang) — Apache License 2.0
+   - wenet-e2e/wesep — Apache License 2.0
+   - Microsoft ONNX Runtime — MIT License
+
+2. Next-gen Kaldi sherpa-onnx (v2.0.3 XCFramework & Sources/SherpaOnnx/SherpaOnnx.swift)
+   Source: https://github.com/k2-fsa/sherpa-onnx
+   Copyright (c) 2023 Xiaomi Corporation — Licensed under Apache License 2.0.
+
+3. MLX Swift (v0.33.0)
+   Source: https://github.com/ml-explore/mlx-swift
+   Copyright (c) 2023 ml-explore — Licensed under the MIT License.
+
+4. Swift Numerics (v1.0.3)
+   Source: https://github.com/apple/swift-numerics
+   Licensed under Apache License 2.0 with Runtime Library Exception.
+
+5. ONNX Runtime (v1.28.2, packaged via csukuangfj/onnxruntime-libs)
+   Source: https://github.com/microsoft/onnxruntime
+   Copyright (c) Microsoft Corporation — Licensed under the MIT License.
+
+See THIRD_PARTY_NOTICES.md for full dependency citations, URLs, and license details.
