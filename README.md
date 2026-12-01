@@ -4,8 +4,6 @@ Low-latency, on-device **Target Speaker Extraction (TSE)** virtual microphone fo
 
 SwiftMic runs [VoxLock](https://huggingface.co/arbazsiddiqui/voxlock) natively inside Swift via compiled [**MLX Swift**](https://github.com/ml-explore/mlx-swift) Metal GPU graphs (zero Python IPC) and routes isolated speech through a lock-free C/CoreAudio bridge into a clean-room **`AudioServerPlugIn`** HAL virtual microphone (`SwiftMic Virtual Mic`).
 
-> **Note:** [`ai_virtual_mic_blueprint.md`](ai_virtual_mic_blueprint.md) is preserved as the initial exploratory plan (`DeepFilterNet` / `WeSpeaker` / `AVAudioEngine`). The shipped implementation instead uses **VoxLock** (unified `ECAPA-TDNN` speaker encoder + causal `BSRNN` separator), **`mlx-swift`**, **`AUHAL` + lock-free SPSC ring buffers**, and a custom C++ `AudioServerPlugIn`.
-
 ---
 
 ## Architecture
